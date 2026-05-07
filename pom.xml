@@ -1,35 +1,56 @@
 <project>
-    <modelVersion>4.0.0</modelVersion>
-    <groupId>com.lab</groupId>
-    <artifactId>shipping-app</artifactId>
-    <version>1.0-SNAPSHOT</version>
-
-    <properties>
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
-    </properties>
-
-    <dependencies>
-        <dependency>
-            <groupId>ch.qos.logback</groupId>
-            <artifactId>logback-classic</artifactId>
-            <version>1.4.14</version>
-        </dependency>
-        <dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter</artifactId>
-            <version>5.9.2</version>
-            <scope>test</scope>
-        </dependency>
-    </dependencies>
-
-    <build>
-        <plugins>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-surefire-plugin</artifactId>
-                <version>3.0.0-M7</version>
-            </plugin>
-        </plugins>
-    </build>
+<modelVersion>4.0.0</modelVersion>
+<groupId>com.lab</groupId>
+<artifactId>shipping-app</artifactId>
+<version>1.0-SNAPSHOT</version>
+<properties>
+<maven.compiler.source>17</maven.compiler.source>
+<maven.compiler.target>17</maven.compiler.target>
+</properties>
+<dependencies>
+<!-- Error:  Failed to execute goal on project shipping-app: Could not resolve dependencies for project com.lab:shipping-app:jar:1.0-SNAPSHOT
+        Error:  dependency: ch.qos.logback:logback-classic:jar:9.9.9 (compile)
+        Error:  	Could not find artifact ch.qos.logback:logback-classic:jar:9.9.9 in central (https://repo.maven.apache.org/maven2)
+        Error:
+        Error:  -> [Help 1]
+        Error:
+        Error:  To see the full stack trace of the errors, re-run Maven with the -e switch.
+        Error:  Re-run Maven using the -X switch to enable full debug logging.
+        Error:
+        Error:  For more information about the errors and possible solutions, please read the following articles:
+        Error:  [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException
+        Error: Process completed with exit code 1 -->
+<dependency>
+<groupId>ch.qos.logback</groupId>
+<artifactId>logback-classic</artifactId>
+<version>1.4.11</version>
+</dependency>
+<dependency>
+<groupId>org.junit.jupiter</groupId>
+<artifactId>junit-jupiter</artifactId>
+<version>5.9.2</version>
+<scope>test</scope>
+</dependency>
+<dependency>
+<groupId>org.testng</groupId>
+<artifactId>testng</artifactId>
+<version>RELEASE</version>
+<scope>compile</scope>
+</dependency>
+<dependency>
+<groupId>junit</groupId>
+<artifactId>junit</artifactId>
+<version>4.13.2</version>
+<scope>compile</scope>
+</dependency>
+</dependencies>
+<build>
+<plugins>
+<plugin>
+<groupId>org.apache.maven.plugins</groupId>
+<artifactId>maven-surefire-plugin</artifactId>
+<version>2.12.4</version>
+</plugin>
+</plugins>
+</build>
 </project>
