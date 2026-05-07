@@ -13,4 +13,5 @@ jobs:
           distribution: 'temurin'
 
       - name: Build with Maven
+        working-directory : 9.10
         run: mvn package
